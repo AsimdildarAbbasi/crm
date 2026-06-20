@@ -1,0 +1,6 @@
+{
+  "name": "CRM Portal",
+  "description": "Enterprise-grade Customer Relationship Management (CRM) Portal built with Express, React, PostgreSQL, and Role-Based Access Control (RBAC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
